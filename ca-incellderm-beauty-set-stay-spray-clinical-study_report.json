@@ -860,5 +860,9 @@
       ],
       "conclusion": "Le RIMAN Skincare INCELLDERM Beauty Set & Stay Makeup Spray démontre une capacité exceptionnelle de stabilisation de la barrière post-intervention, comme en témoignent une note Top-2-Box de 89,0 % pour la douceur et une forte rétention d'hydratation dans les microclimats canadiens. Cependant, le succès commercial est actuellement limité par un NPS négatif important (-51,5), principalement dû à l'incertitude des consommateurs concernant la compatibilité avec le maquillage et à la disponibilité locale limitée. Les interventions stratégiques devraient se concentrer sur la réduction de l'écart entre l'efficacité clinique et l'utilisabilité quotidienne grâce à des campagnes éducatives ciblées et à des partenariats commerciaux élargis. En abordant ces barrières logistiques et perceptuelles, RIMAN peut transformer les utilisateurs très satisfaits en défenseurs vocaux, libérant ainsi le plein potentiel de marché de cette solution dermo-cosmétique spécialisée en Amérique du Nord."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
